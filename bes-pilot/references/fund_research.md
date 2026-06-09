@@ -121,9 +121,11 @@ CNBCe yazısı veya başka kaynak fon adını verir, fon kodu (3 harf) genelde v
 
 > ⚠️ Bu liste **2026 başı itibarıyla** derlenmiştir. Kod ve fon ismi eşleştirmesi her ay TEFAS'tan **çapraz doğrulanmalı** — fonlar isim değiştirebilir, fon birleşmesi olabilir, yeni kodlar açılır. Aylık revizede top performer'ları **daima sıfırdan araştır**, bu listeyi sadece "bu kodu görürsen aşağı yukarı budur" diye referans olarak kullan.
 
+> 🚫 **BEFAS "YABANCI" BLOĞU (10.08.2022 mevzuatı)**: Unvanında **"Yabancı"** geçen fonlar BEFAS üzerinden (yani başka kurumdan) **alınamaz** — eSube işlemi reddeder. Bu yüzden aşağıdaki tabloda 🚫 ile işaretli "yabancı" fonları (AVR gibi) **kullanıcının kendi kurumu değilse sepete koyma**. Performansı ne kadar güçlü olursa olsun BEFAS'ta bloklu. Yerine adında "yabancı" geçmeyen lokal/değişken teknoloji fonu seç (BZY, TBJ, GCN, FFC, TVH, MEV gibi). Not: kullanıcı fonun kurucusuyla aynı kurumdaysa kendi yabancı fonunu alabilir (BEFAS gerekmez).
+
 | Tema | Kod | Fon Adı | Kurucu |
 |---|---|---|---|
-| Teknoloji yabancı | AVR | Teknoloji Sektörü Yabancı Değişken EYF | Agesa |
+| Teknoloji yabancı 🚫BEFAS | AVR | Teknoloji Sektörü Yabancı Değişken EYF | Agesa |
 | Teknoloji lokal hisse | TVH | Teknoloji ŞTİ. Hisse Senedi EYF | Agesa |
 | Teknoloji lokal hisse | TBJ | Teknoloji Sektörü Hisse Senedi EYF | Türkiye Hayat |
 | Teknoloji yeni nesil | GCN | Yeni Teknolojiler Hisse Senedi EYF | Garanti |
